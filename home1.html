@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CodeBattle Entry</title>
+   
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="bg-decor">
+        <div class="container">
+            <h1>CodeBattle Entry Portal</h1>
+            <p class="subtitle">Join the arena and showcase your coding skills.</p>
+
+            <form id="contestForm">
+                
+                <label for="name">Full Name</label>
+                <input type="text" id="name" placeholder="Enter your full name" required>
+                <span class="error" id="nameError"></span>
+
+
+                <label for="email">Email Address</label>
+                <input type="email" id="email" placeholder="your.email@example.com" required>
+                <span class="error" id="emailError"></span>
+
+                
+                <label for="phone">Contact Number</label>
+                <input type="tel" id="phone" placeholder="+91 00000 00000" pattern="[0-9+\-\s]{10,15}" required>
+                <span class="error" id="phoneError"></span>
+
+                                <label for="gender">Gender</label>
+                <select id="gender" required>
+                    <option value="">Select gender</option>
+                    <option value="Male">Male</option>
+                    <option value="Female">Female</option>
+                    <option value="Other">Other</option>
+                    <option value="Prefer not to say">Prefer not to say</option>
+                </select>
+                <span class="error" id="genderError"></span>
+
+                
+                <label for="language">Preferred Language</label>
+                <select id="language" required>
+                    <option value="">Select your language</option>
+                    <option value="Python">Python</option>
+                    <option value="C">C</option>
+                    <option value="C++">C++</option>
+                    <option value="JavaScript">JavaScript</option>
+                    <option value="Java">Java</option>
+                </select>
+                <span class="error" id="languageError"></span>
+
+
+                <label>Experience Level</label>
+                <div class="radio-group">
+                    <label class="radio-pill">
+                        <input type="radio" id="beginner" name="experience" value="Beginner" required>
+                        <span>Beginner</span>
+                    </label>
+                    <label class="radio-pill">
+                        <input type="radio" id="intermediate" name="experience" value="Intermediate">
+                        <span>Intermediate</span>
+                    </label>
+                    <label class="radio-pill">
+                        <input type="radio" id="advanced" name="experience" value="Advanced">
+                        <span>Advanced</span>
+                    </label>
+                </div>
+                <span class="error" id="experienceError"></span>
+              
+                <button type="submit">Submit Entry</button>
+		
+            </form>
+            <p id="submitMessage" class="hidden"></p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
